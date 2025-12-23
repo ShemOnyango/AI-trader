@@ -1,0 +1,17 @@
+{
+    "model_type": "garch_model",
+    "feature_columns": [
+        "returns"
+    ],
+    "target_column": "returns",
+    "metrics": {
+        "mse": 6.955971701932841,
+        "mae": 2.63741761993296
+    },
+    "params": {
+        "p": 1,
+        "q": 1
+    },
+    "data_type": "stock",
+    "vs_currency": null
+}

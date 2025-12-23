@@ -1,0 +1,22 @@
+{
+    "model_type": "linear_regression",
+    "feature_columns": [
+        "return_1d",
+        "return_5d",
+        "volume",
+        "rsi_14",
+        "macd"
+    ],
+    "target_column": "close",
+    "metrics": {
+        "mse": 471.3512136900977,
+        "rmse": 21.71062444265705,
+        "mae": 21.2605586715154,
+        "r2": -3.6369085753686337
+    },
+    "best_params": {
+        "ridge__alpha": 0.01
+    },
+    "data_type": "stock",
+    "vs_currency": null
+}

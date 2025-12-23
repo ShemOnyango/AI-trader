@@ -1,0 +1,23 @@
+{
+    "model_type": "lstm",
+    "feature_columns": [
+        "close",
+        "volume",
+        "sma_20",
+        "ema_12",
+        "rsi_14",
+        "bb_upper",
+        "bb_lower",
+        "macd"
+    ],
+    "lookback": 60,
+    "metrics": {
+        "mse": 33789.42578125,
+        "rmse": 183.81900277514836,
+        "mae": 183.8030242919922,
+        "r2": -1366954.25
+    },
+    "r_squared": -1366954.25,
+    "data_type": "stock",
+    "vs_currency": null
+}

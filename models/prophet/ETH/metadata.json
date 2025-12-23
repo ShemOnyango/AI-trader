@@ -1,0 +1,13 @@
+{
+    "model_type": "prophet",
+    "feature_columns": [],
+    "target_column": "y",
+    "metrics": {
+        "mse": 5383861.414679086,
+        "rmse": 2320.314938683774,
+        "mae": 2087.4179738174366,
+        "r2": -13.556758860908168
+    },
+    "data_type": "crypto",
+    "vs_currency": "USD"
+}

@@ -1,0 +1,41 @@
+{
+    "balance": 95002.41738605499,
+    "positions": {
+        "AAPL": {
+            "qty": 777,
+            "avg_price": 6.4318952560424805
+        }
+    },
+    "orders": {},
+    "order_history": [
+        {
+            "id": "ae28675f-0fe8-4ea1-a0ea-b1beed553ee3",
+            "symbol": "AAPL",
+            "qty": 777,
+            "side": "buy",
+            "type": "market",
+            "time_in_force": "day",
+            "limit_price": null,
+            "stop_price": null,
+            "status": "filled",
+            "created_at": "2025-08-10T15:16:51.356327",
+            "filled_at": "2025-08-10T15:16:51.356327",
+            "filled_qty": 777,
+            "filled_price": 6.4318952560424805,
+            "filled_value": 4997.582613945007
+        }
+    ],
+    "transaction_log": [
+        {
+            "timestamp": "2025-08-10T15:16:51.356327",
+            "type": "order",
+            "side": "buy",
+            "symbol": "AAPL",
+            "qty": 777,
+            "price": 6.4318952560424805,
+            "value": 4997.582613945007,
+            "balance_after": 95002.41738605499
+        }
+    ],
+    "position_rules": {}
+}

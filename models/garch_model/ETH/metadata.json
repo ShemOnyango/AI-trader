@@ -1,0 +1,17 @@
+{
+    "model_type": "garch_model",
+    "feature_columns": [
+        "returns"
+    ],
+    "target_column": "returns",
+    "metrics": {
+        "mse": 0.14566577713709714,
+        "mae": 0.38166186230365895
+    },
+    "params": {
+        "p": 1,
+        "q": 1
+    },
+    "data_type": "crypto",
+    "vs_currency": "USD"
+}
